@@ -1,0 +1,22 @@
+.page {
+  padding-top: 40px;
+}
+
+.page h1 {
+  margin-bottom: var(--gap);
+}
+
+.catalog {
+  display: grid;
+  gap: 40px;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding-top: 24px;
+  }
+
+  .catalog {
+    gap: 24px;
+  }
+}

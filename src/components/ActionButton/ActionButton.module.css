@@ -1,0 +1,50 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 12px 32px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.green {
+  color: #fff;
+  background: var(--green);
+}
+
+.green:hover:not(:disabled) {
+  background: var(--dark);
+}
+
+.white {
+  color: var(--dark);
+  background: #fff;
+}
+
+.white:hover:not(:disabled) {
+  background: var(--dark);
+  color: #fff;
+}
+
+.added, .added:hover {
+  border-color: var(--dark);
+  color: var(--dark);
+  background: #fff;
+}
+
+.button:disabled {
+  opacity: .8;
+}
+
+@media (max-width: 600px) {
+  .button {
+    min-height: 48px;
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}

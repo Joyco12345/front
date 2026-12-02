@@ -1,0 +1,54 @@
+.fields {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 58px;
+  padding: 14px 31px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--dark);
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.field input::placeholder {
+  color: var(--gray);
+}
+
+.field span {
+  color: #b51e22;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.light input {
+  border-color: #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.light input::placeholder, .light .field span {
+  color: #fff;
+}
+
+.light input:focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 600px) {
+  .field input {
+    min-height: 48px;
+    padding: 10px 14px;
+    font-size: 16px;
+  }
+}

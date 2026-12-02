@@ -1,0 +1,67 @@
+.dialog {
+  position: fixed;
+  inset: min(260px, 30vh) 0 auto;
+  width: min(548px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 80px 32px 32px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--green);
+  color: #fff;
+}
+
+.dialog::backdrop {
+  background: rgb(40 40 40 / 40%);
+}
+
+.dialog h2 {
+  margin-bottom: 24px;
+  font-size: clamp(24px, 4vw, 40px);
+  line-height: 1.1;
+}
+
+.dialog p {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.dialog p + p {
+  margin-top: 16px;
+}
+
+.dialog button {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 46px;
+  line-height: .8;
+}
+
+.dialog button:focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 600px) {
+  .dialog {
+    padding: 20px 50px 20px 20px;
+  }
+
+  .dialog p {
+    font-size: 16px;
+  }
+
+  .dialog button {
+    top: 12px;
+    right: 9px;
+    width: 32px;
+    height: 32px;
+    font-size: 34px;
+  }
+}

@@ -1,0 +1,7 @@
+.status {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  min-height: 48px;
+  font-weight: 500;
+}

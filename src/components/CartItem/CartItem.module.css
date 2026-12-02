@@ -1,0 +1,82 @@
+.item {
+  display: grid;
+  grid-template-columns: minmax(100px, 26%) minmax(0, 1fr);
+  min-height: 180px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.picture {
+  position: relative;
+  border-right: 1px solid var(--line);
+}
+
+.picture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: var(--gap);
+  padding: 22px 56px 22px 32px;
+}
+
+.details h2 {
+  overflow: hidden;
+  font-size: 20px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.details h2 a:hover, .remove:hover:not(:disabled) {
+  color: var(--green);
+}
+
+.remove {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 34px;
+  line-height: .8;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px var(--gap);
+}
+
+@media (max-width: 700px) {
+  .item {
+    min-height: 140px;
+  }
+
+  .details {
+    padding: 12px 30px 12px 12px;
+  }
+
+  .details h2 {
+    font-size: 16px;
+  }
+
+  .remove {
+    top: 8px;
+    right: 5px;
+    width: 24px;
+    font-size: 26px;
+  }
+}

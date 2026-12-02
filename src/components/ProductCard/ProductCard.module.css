@@ -1,0 +1,94 @@
+.card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.picture {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+
+.picture img {
+  width: 100%;
+  height: clamp(160px, 19.7vw, 284px);
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  pointer-events: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--green);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.add {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  opacity: 0;
+  padding-inline: 8px;
+}
+
+.card:hover .add, .card:focus-within .add {
+  opacity: 1;
+}
+
+.details {
+  display: grid;
+  gap: 16px;
+  padding: 20px 32px 32px;
+}
+
+.details h3 {
+  min-width: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.details h3 a {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.details h3 a:hover {
+  color: var(--green);
+}
+
+@media (max-width: 850px) {
+  .details {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .details h3, .badge {
+    font-size: 16px;
+  }
+
+  .badge {
+    top: 8px;
+    right: 8px;
+  }
+
+  .add {
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+  }
+}
+
+@media (hover: none) {
+  .add {
+    opacity: 1;
+  }
+}

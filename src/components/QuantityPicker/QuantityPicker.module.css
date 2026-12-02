@@ -1,0 +1,59 @@
+.picker {
+  display: inline-flex;
+  align-items: stretch;
+  flex: none;
+  width: max-content;
+  min-height: 58px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.picker button {
+  display: grid;
+  width: 58px;
+  min-height: 56px;
+  place-items: center;
+  margin: -1px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--gray);
+  background: #fff;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.picker button:hover:not(:disabled) {
+  color: var(--green);
+  border-color: var(--green);
+  z-index: 1;
+}
+
+.picker button:disabled {
+  color: #a9a9a9;
+}
+
+.picker output {
+  display: grid;
+  min-width: 56px;
+  padding-inline: 8px;
+  place-items: center;
+}
+
+@media (max-width: 900px) {
+  .picker {
+    min-height: 48px;
+    font-size: 16px;
+  }
+
+  .picker button {
+    width: 40px;
+    min-height: 46px;
+  }
+
+  .picker output {
+    min-width: 40px;
+  }
+}
